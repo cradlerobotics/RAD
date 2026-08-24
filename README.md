@@ -20,6 +20,8 @@ The following artefacts will be made available here:
 
 - `REQUIREMENTS.xlsx` — RAD natural-language requirements, HRT taxonomy
   classifications, and FRETISH formalisation.
+- `FRET_files` - JSON files for each of the taxonomy categories that can 
+  be imported directly into FRET.
 - Supporting formalisation and analysis artefacts associated with the RAD
   requirements, where applicable.
 
