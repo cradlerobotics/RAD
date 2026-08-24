@@ -1,0 +1,157 @@
+{
+    "requirements": [
+        {
+            "reqid": "C07_a",
+            "parent_reqid": "",
+            "project": "TeamPerformanceMonitoring",
+            "rationale": "",
+            "comments": "",
+            "fulltext": "In task_execution Robot shall always satisfy monitor_user_attention & monitor_user_engagement",
+            "status": "",
+            "semantics": {
+                "type": "nasa",
+                "scope": {
+                    "type": "in"
+                },
+                "condition": "null",
+                "probability": "null",
+                "timing": "always",
+                "response": "satisfaction",
+                "variables": [
+                    "task_execution",
+                    "monitor_user_attention",
+                    "monitor_user_engagement"
+                ],
+                "scope_mode": "task_execution",
+                "scopeTextRange": [
+                    0,
+                    16
+                ],
+                "component_name": "Robot",
+                "componentTextRange": [
+                    18,
+                    22
+                ],
+                "timingTextRange": [
+                    30,
+                    35
+                ],
+                "post_condition": "(monitor_user_attention & monitor_user_engagement)",
+                "responseTextRange": [
+                    37,
+                    92
+                ],
+                "diagramVariables": "M = <b><i>task_execution</i></b>, Response = <b><i>(monitor_user_attention & monitor_user_engagement)</i></b>.",
+                "description": "SCOPE: in every interval where <b><i>task_execution</i></b> holds.<br>TRIGGER: first point in the interval.<br>REQUIRED BEHAVIOR: for every trigger, <b><i>(monitor_user_attention & monitor_user_engagement)</i></b> must hold at all time points between (and including) the trigger and the end of the interval.",
+                "probabilistic_description": "SCOPE: in every interval where <b><i>task_execution</i></b> holds.<br>TRIGGER: first point in the interval.<br>REQUIRED BEHAVIOR: for every trigger, with probability >=1, <b><i>(monitor_user_attention & monitor_user_engagement)</i></b> must hold at all time points between (and including) the trigger and the end of the interval.",
+                "diagram": "_media/user-interface/examples/svgDiagrams/in_null_always_satisfaction.svg",
+                "scope_mode_pt": "task_execution",
+                "scope_mode_ft": "task_execution",
+                "scope_mode_pctl": "task_execution",
+                "post_condition_unexp_pt": "(monitor_user_attention & monitor_user_engagement)",
+                "post_condition_unexp_ft": "(monitor_user_attention & monitor_user_engagement)",
+                "post_condition_unexp_pctl": "(monitor_user_attention & monitor_user_engagement)",
+                "post_condition_SMV_pt": "(monitor_user_attention & monitor_user_engagement)",
+                "post_condition_SMV_ft": "(monitor_user_attention & monitor_user_engagement)",
+                "post_condition_MLTL_ft": "(monitor_user_attention & monitor_user_engagement)",
+                "post_condition_PRISM_pctl": "(monitor_user_attention & monitor_user_engagement)",
+                "ft": "(LAST V (task_execution -> (monitor_user_attention & monitor_user_engagement)))",
+                "pt": "(H (task_execution -> (monitor_user_attention & monitor_user_engagement)))",
+                "pctl": "P>=1[((G ((! (Fin_task_execution & (! LAST))) | (X (P>=1[(Lin_task_execution R (monitor_user_attention & monitor_user_engagement))])))) & (task_execution => (Lin_task_execution | (P>=1[(Lin_task_execution R (monitor_user_attention & monitor_user_engagement))]))))]",
+                "ptExpanded": "(H (task_execution -> (monitor_user_attention & monitor_user_engagement)))",
+                "CoCoSpecCode": "H((task_execution => (monitor_user_attention and monitor_user_engagement)))",
+                "ftExpanded": "(LAST V (task_execution -> (monitor_user_attention & monitor_user_engagement)))",
+                "pctlExpanded": "P>=1[((G ((! (((! task_execution) & (X task_execution)) & (! false))) | (X (P>=1[((task_execution & (X (! task_execution))) R (monitor_user_attention & monitor_user_engagement))])))) & (task_execution => ((task_execution & (X (! task_execution))) | (P>=1[((task_execution & (X (! task_execution))) R (monitor_user_attention & monitor_user_engagement))]))))]",
+                "ftInfAUExpanded": "(G (task_execution -> (monitor_user_attention & monitor_user_engagement)))",
+                "mltlExpanded": "(G[0,M] (p0 -> p1))",
+                "WESTMapping": "p0: task_execution<br/>p1: (monitor_user_attention & monitor_user_engagement)",
+                "R2U2Code": "(task_execution -> (monitor_user_attention && monitor_user_engagement))",
+                "component": "Robot"
+            },
+            "_id": "a6aa39f0-9c95-11f1-8812-295662939ba9"
+        }
+    ],
+    "variables": [
+        {
+            "project": "TeamPerformanceMonitoring",
+            "component_name": "Robot",
+            "variable_name": "monitor_user_attention",
+            "reqs": [
+                "a6aa39f0-9c95-11f1-8812-295662939ba9"
+            ],
+            "dataType": "boolean",
+            "idType": "Output",
+            "moduleName": "",
+            "description": "",
+            "assignment": "",
+            "assignmentVariables": [],
+            "copilotAssignment": "",
+            "r2u2Assignment": "",
+            "smvAssignment": "",
+            "smvAssignmentVariables": [],
+            "modeRequirement": "",
+            "modeldoc": false,
+            "modeldoc_id": "",
+            "modeldoc_vectorIndex": null,
+            "modelComponent": "",
+            "completed": true,
+            "r2u2Completed": true,
+            "smvCompleted": true,
+            "_id": "TeamPerformanceMonitoringRobotmonitor_user_attention"
+        },
+        {
+            "project": "TeamPerformanceMonitoring",
+            "component_name": "Robot",
+            "variable_name": "monitor_user_engagement",
+            "reqs": [
+                "a6aa39f0-9c95-11f1-8812-295662939ba9"
+            ],
+            "dataType": "boolean",
+            "idType": "Output",
+            "moduleName": "",
+            "description": "",
+            "assignment": "",
+            "assignmentVariables": [],
+            "copilotAssignment": "",
+            "r2u2Assignment": "",
+            "smvAssignment": "",
+            "smvAssignmentVariables": [],
+            "modeRequirement": "",
+            "modeldoc": false,
+            "modeldoc_id": "",
+            "modeldoc_vectorIndex": null,
+            "modelComponent": "",
+            "completed": true,
+            "r2u2Completed": true,
+            "smvCompleted": true,
+            "_id": "TeamPerformanceMonitoringRobotmonitor_user_engagement"
+        },
+        {
+            "project": "TeamPerformanceMonitoring",
+            "component_name": "Robot",
+            "variable_name": "task_execution",
+            "reqs": [
+                "a6aa39f0-9c95-11f1-8812-295662939ba9"
+            ],
+            "dataType": "boolean",
+            "idType": "Input",
+            "moduleName": "",
+            "description": "",
+            "assignment": "",
+            "assignmentVariables": [],
+            "copilotAssignment": "",
+            "r2u2Assignment": "",
+            "smvAssignment": "",
+            "smvAssignmentVariables": [],
+            "modeRequirement": "",
+            "modeldoc": false,
+            "modeldoc_id": "",
+            "modeldoc_vectorIndex": null,
+            "modelComponent": "",
+            "completed": true,
+            "r2u2Completed": true,
+            "smvCompleted": true,
+            "_id": "TeamPerformanceMonitoringRobottask_execution"
+        }
+    ]
+}
